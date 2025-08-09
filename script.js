@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     let flashcards = [];
     let currentIndex = 0;
-    const BACKEND_URL = 'http://localhost:3000';
+    const BACKEND_URL = 'https://flashcard-backend-y91q.onrender.com';
 
     loadCards();
 
