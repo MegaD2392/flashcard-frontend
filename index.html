@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"></link>
+</head>
+<body>
+    <div class="container">
+        <h1>Flashcards For Tenny!</h1>
+        <div class="card-management">
+            <h2>Manage Cards</h2>
+            <div class="add-card-form">
+                <input type="text" placeholder="Enter phrase." id="frontInput"/>
+                <input type="text" placeholder="Enter definition" id="backInput"/>
+                <button id="addCardBtn">Add Flashcard</button>
+            </div>
+            <button id="shuffleCardBtn">Shuffle Cards</button>
+            <button id="clearCardBtn">Clear All Cards</button>
+        </div>
+        <div class="flashcard-container" id="flashcardContainer">
+            <div id="currentFlashcardDisplay"></div>
+            <div class="card-navigation">
+                <button id="prevCardBtn">Back</button>
+                <button id="nextCardBtn">Next</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
